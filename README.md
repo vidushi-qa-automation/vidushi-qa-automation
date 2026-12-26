@@ -15,13 +15,20 @@ My core automation foundation is Selenium with Java. I also work with manual, fu
 - **Quality ownership:** Test planning, risk analysis, defect triage, root-cause discussions and release-readiness communication.
 - **Team contribution:** Mentoring, knowledge sharing and coordination across delivery teams.
 
-## Portfolio projects
+## Featured portfolio projects
 
-| Repository | Focus |
-|---|---|
-| [Enterprise QA Leadership Toolkit](https://github.com/vidushi-qa-automation/enterprise-qa-leadership) | Risk-based test strategy, traceability, test scenarios, defect RCA, quality metrics and release decisions |
-| [Enterprise Automation Framework](https://github.com/vidushi-qa-automation/enterprise-automation-framework) | Playwright + TypeScript UI and API automation foundations |
-| [AI Quality Evaluation Lab](https://github.com/vidushi-qa-automation/ai-quality-evaluation-lab) | Structured evaluation of AI responses for relevance, groundedness, completeness and safe behaviour |
+| Project | What it demonstrates | CI |
+|---|---|---|
+| [Enterprise QA Leadership Toolkit](https://github.com/vidushi-qa-automation/enterprise-qa-leadership) | Risk-based test strategy, requirements traceability, test design, defect RCA, CAPA, quality metrics and release decisions | Documentation project |
+| [Enterprise Automation Framework](https://github.com/vidushi-qa-automation/enterprise-automation-framework) | Playwright + TypeScript UI and API tests, stable locators, assertions and automated execution | [![Playwright Tests](https://github.com/vidushi-qa-automation/enterprise-automation-framework/actions/workflows/playwright.yml/badge.svg?branch=main)](https://github.com/vidushi-qa-automation/enterprise-automation-framework/actions/workflows/playwright.yml) |
+| [AI Quality Evaluation Lab](https://github.com/vidushi-qa-automation/ai-quality-evaluation-lab) | Weighted evaluation rubrics, prohibited phrase checks, unit tests and a human-review benchmark design | [![Python Tests](https://github.com/vidushi-qa-automation/ai-quality-evaluation-lab/actions/workflows/python-tests.yml/badge.svg?branch=main)](https://github.com/vidushi-qa-automation/ai-quality-evaluation-lab/actions/workflows/python-tests.yml) |
+
+### Recent CI verification
+
+- [Playwright UI/API workflow — successful run](https://github.com/vidushi-qa-automation/enterprise-automation-framework/actions/runs/51919328993)
+- [AI evaluation and benchmark workflow — successful run](https://github.com/vidushi-qa-automation/ai-quality-evaluation-lab/actions/runs/51920185213)
+
+The AI benchmark's human-review template is intentionally blank until independent human scoring is completed. Its automated checks are deterministic phrase/rubric checks, not a claim of semantic or factual validation.
 
 ## How I think about quality
 
