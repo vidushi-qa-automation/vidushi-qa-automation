@@ -1,35 +1,38 @@
 # Vidushi Dubey
 
-**Quality Engineering | Enterprise QA | Test Automation | QA Delivery**
+**Quality Engineering | Enterprise QA | Selenium + Java | NetSuite | API Testing**
 
-I work in software quality assurance, with experience across enterprise application testing and UI automation. My current focus is on making quality practices visible, risk-based and practical for delivery teams.
+I work across enterprise software quality, combining functional testing, automation and practical delivery ownership. My experience includes business-critical workflows, defect investigation, release readiness and collaboration with engineering and product teams.
 
-## Experience and current focus
+My core automation foundation is Selenium with Java. I also work with manual, functional, regression and integration testing, NetSuite enterprise workflows and API validation with Postman. I am currently building deeper hands-on capability in Playwright, JavaScript/TypeScript, API automation, CI/CD and AI application quality evaluation.
 
-- **Enterprise QA:** Functional, regression, integration and end-to-end testing of business workflows
-- **Automation:** Selenium with Java; building stronger foundations in Playwright and JavaScript
-- **ERP / business applications:** QA experience with NetSuite
-- **API testing:** Learning and practising API validation with Postman
-- **Quality delivery:** Test planning, defect analysis, release readiness and collaboration across delivery teams
+## What I bring
 
-## Portfolio
+- **Enterprise QA:** Functional, regression, integration and end-to-end testing of complex business workflows.
+- **UI automation:** Selenium WebDriver with Java; framework maintenance and test automation.
+- **ERP applications:** NetSuite business-process testing and enterprise workflow validation.
+- **API testing:** Postman-based request/response validation and API test design.
+- **Quality ownership:** Test planning, risk analysis, defect triage, root-cause discussions and release-readiness communication.
+- **Team contribution:** Mentoring, knowledge sharing and coordination across delivery teams.
 
-| Project | What it demonstrates |
+## Portfolio projects
+
+| Repository | Focus |
 |---|---|
-| [Enterprise QA Leadership](https://github.com/vidushi-qa-automation/enterprise-qa-leadership) | Risk-based test strategy, test planning, defect triage and release-readiness artefacts |
-| [Enterprise Automation Framework](https://github.com/vidushi-qa-automation/enterprise-automation-framework) | A practical UI/API automation framework, developed incrementally |
-| [AI Quality Evaluation Lab](https://github.com/vidushi-qa-automation/ai-quality-evaluation-lab) | Structured evaluation of AI responses for correctness, grounding and safety |
+| [Enterprise QA Leadership Toolkit](https://github.com/vidushi-qa-automation/enterprise-qa-leadership) | Risk-based test strategy, traceability, test scenarios, defect RCA, quality metrics and release decisions |
+| [Enterprise Automation Framework](https://github.com/vidushi-qa-automation/enterprise-automation-framework) | Playwright + TypeScript UI and API automation foundations |
+| [AI Quality Evaluation Lab](https://github.com/vidushi-qa-automation/ai-quality-evaluation-lab) | Structured evaluation of AI responses for relevance, groundedness, completeness and safe behaviour |
 
-## How I approach quality
+## How I think about quality
 
-I aim to connect testing activity to business risk: understand the workflow, identify what can fail, choose proportionate coverage, make defects actionable and communicate release confidence clearly.
+I start with the business workflow and its failure modes. I make risk and coverage visible, choose testing that is proportionate to impact, investigate defects with evidence, and communicate what the test results do—and do not—tell us about release confidence.
 
-The examples in these repositories use fictional systems and synthetic data. They are portfolio exercises, not representations of confidential employer work.
+All portfolio examples use fictional applications and synthetic data. They are independent demonstrations and do not disclose employer, customer or production information.
 
-## Learning in progress
+## Current learning focus
 
-Playwright, JavaScript/TypeScript, API automation and AI quality evaluation.
+Playwright, JavaScript/TypeScript, API automation, CI/CD practices and AI/LLM application evaluation.
 
 ---
 
-*This portfolio is a work in progress. I document the reasoning, trade-offs and validation behind each project as it develops.*
+*I value clear reasoning, maintainable tests and quality practices that help teams make better release decisions.*
